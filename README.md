@@ -1,4 +1,4 @@
-# ignition-flow-stack
+# Ignition Flow Stack
 
 Docker-based industrial data stack using Ignition, Timebase, and Flow Software. A learning project comparing industrial analytics platforms.
 
